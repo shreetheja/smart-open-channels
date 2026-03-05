@@ -1,0 +1,8 @@
+{
+  "name": "smart-open-channels",
+  "version": "0.0.1",
+  "description": "Send one message to any channel — Slack, Telegram, WhatsApp, Teams and more",
+  "main": "src/index.js",
+  "keywords": ["messaging", "slack", "telegram", "whatsapp", "teams", "notifications"],
+  "license": "MIT"
+}

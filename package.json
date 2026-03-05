@@ -1,0 +1,13 @@
+{
+  "name": "smart-open-channels-workspace",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Monorepo workspace for smart-open-channels",
+  "scripts": {
+    "test": "echo \"No tests yet\"",
+    "lint": "echo \"No linter configured yet\""
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
